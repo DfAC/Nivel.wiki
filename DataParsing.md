@@ -43,5 +43,12 @@ FOR /f %%F IN ('dir /b *.log') DO (
 grep "C1N1 X" %%F | tr -s ' ' | cut -d" " -f1,2,7-9 | cut -d. -f1-4 | tr -s ' ' ',' > %%~nF.csv
 )
 ```
-This code can also be executed by running ExtractNivel.bat.
+This code can also be executed by running *ExtractNivel.bat*.
+
+
+
+[^1]: The easiest way to run bash in windows is to install [cmder](http://cmder.net/). It allows to run bash from Windows cmd or run native bash environment inside Windows. It also looks nicer than *Cygwin* or native *cmd.exe*.
+
+[TechRef]: https://github.com/DfAC/Nivel/blob/master/Docs/Nivel200_TechRef.pdf "Nivel200_TechRef"
+[Portmon]: https://technet.microsoft.com/en-us/sysinternals/bb896644
 

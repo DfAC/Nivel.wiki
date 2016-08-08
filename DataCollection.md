@@ -14,3 +14,7 @@
 
 * Leica recommend using [Hercules](http://www.hw-group.com/products/hercules/index_en.html) as commands have to be send as hex
 * for command details check data from Leica
+
+
+
+[Portmon]: https://technet.microsoft.com/en-us/sysinternals/bb896644
