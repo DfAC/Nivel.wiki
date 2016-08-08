@@ -10,7 +10,7 @@ A sample dataset *Nivel220.log* is provided, collected on the May 2016 during [W
 
 Work with [Leica Nivel 220](http://leica-geosystems.com/products/levels/leica-nivel210_220) requires three stage approach:
 
-* [Data collection](DataCollection.md);
+* [Data collection](DataCollection);
   * in Windows data is collected using [port sniffer](https://technet.microsoft.com/en-us/sysinternals/bb896644).
 * [Data parsing](DataParsing.md);
 * [Data analysis](DataAnalysis.md);
