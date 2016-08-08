@@ -12,5 +12,5 @@ Work with [Leica Nivel 220](http://leica-geosystems.com/products/levels/leica-ni
 
 * [Data collection](DataCollection);
   * in Windows data is collected using [port sniffer](https://technet.microsoft.com/en-us/sysinternals/bb896644).
-* [Data parsing](DataParsing.md);
-* [Data analysis](DataAnalysis.md);
+* [Data parsing](DataParsing);
+* [Data analysis](DataAnalysis).
