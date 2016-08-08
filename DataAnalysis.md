@@ -9,7 +9,7 @@ This repo includes a sample code demonstrating introductory data analysis of Niv
 
 ## Manuals
 
-The * *./Docs* folder containing all Leica Geosystem manuals for Nivel.
+The [./Docs](../../blob/master/Docs) folder containing all Leica Geosystem manuals for Nivel.
 
 ## Other information
 
